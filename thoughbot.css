@@ -1,0 +1,847 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #201313;
+    color: white;
+    font-family: sans-serif;
+    position: relative;
+    overflow: auto;
+}
+main * h1 {
+    font-size: 3rem !important; 
+}
+ body  p {
+    font-size: 1.3rem;
+    line-height: 1.5rem;
+    color: rgb(206, 202, 202);
+}
+nav .nav-mobile {
+    display: flex;
+    background: #201313;
+    /* background-color: red; */
+    width: 100%;
+    top: 0;
+    padding-block: 1rem;
+    z-index: 1000;
+    position: fixed;
+    justify-content: space-between;
+}
+nav .nav-mobile .logo {
+    margin-left: 2rem;
+}
+nav .nav-mobile .burger {
+    margin-right: 2rem;
+}
+.logo .logo-1 {
+    mask-image:  url("./Brand - Logo _ thoughtbot’s Playbook for great products and teams/imgi_1_thoughtbot_robot_only_red_on_light.svg");
+    mask-size: 100% 100%;
+    background-color: white;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    display: block;
+    width: 30px;
+    /* width: 100%; */
+    height: 40px;
+    object-fit: cover;
+}
+.nav-mobile .logo {
+    display: flex;
+    gap: 1rem;
+}
+.logo .logo-1-h1 {
+    font-weight: bold;
+    align-content: center;
+    font-size: 2.3rem;
+    display: none;
+}
+.nav-mobile .burger  {
+    width: 35px;
+    opacity: 1;
+}
+.nav-mobile .burger  a {
+    display: block;
+    mask-image: url('./Design and Development agency building web and mobile products - thoughtbot/download (2).svg');
+    mask-size: 100% 100%;
+    mask-position: center;
+    background-color: white;
+    mask-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+nav .nav-desktop {
+    display: none;
+}
+
+main {
+    overflow: hidden;
+}
+
+@media screen and (min-width: 950px) {
+    body {
+        /* background: red; */
+    } 
+    .logo .logo-1-h1{
+        display: block;
+    }
+    .section-4 .patner-logos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+}
+.section-9 .container-links {
+    margin-bottom: 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+}
+.section-11 .logo .logo-1-h1 {
+    font-size: 2.5rem;
+}
+.section-11 .all-links  {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+}
+.footer {
+    display: flex;
+    gap: 5rem;
+    justify-content: space-between;
+}
+
+.footer .num-link .link-1 {
+    display: flex;
+    flex-direction: column;
+}
+.footer .num-link .link-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+}
+
+
+
+
+.section-1 {
+    position: relative;
+    margin: auto;
+    margin-top: 13rem;
+    /* border: 1px solid grey; */
+    margin-bottom: 5rem;
+    width: 90%;
+    /* overflow: hidden; */
+}
+.section-1 div h1 {
+    margin-top: 1rem;
+    font-size: 2.8rem;
+}
+
+.section-1 div p {
+    margin-block: 2rem;
+}
+.section-1 .section-1-text button {
+    font-size: 1.3rem;
+    color: white;
+    font-weight: bold;
+    padding: 1rem 3rem;
+    background: rgb(235, 67, 67);
+    border-radius: 40px;
+    cursor: pointer;
+    border: 3px solid   #201313;
+}
+.section-1 .section-1-text button:hover {
+    outline: rgb(235, 67, 67) solid 4px;
+}
+.section-1 .img-1 img {
+    display: none;
+}
+.section-1 .img-2 img {
+    margin-top: 2rem;
+    /* width: 100%; */
+}
+
+
+.feauture-havard {
+    margin: auto;
+    display: flex;
+    position: relative;
+    width: 85%;
+    /* margin-inline: 2rem; */
+}
+.havard-logos {
+    display: flex;
+    justify-content: space-around;
+}
+.havard-logos span {
+    text-transform: uppercase;
+}
+.havard-logos .texts {
+    /* display: inline-block; */
+    /* border: 1px solid red; */
+    margin-inline: 1rem;
+    align-content: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+}
+
+.line-logo-1 img {
+    width: 100%;
+}
+.line-logo-2 img {
+    width: 100%;
+}
+.havard-logo {
+    position: absolute;
+    right: 0;
+    background: white;
+    padding: 1.5rem;
+}
+.slides-vid {
+    margin-block: 2rem;
+}
+
+
+.section-2 {
+    margin: auto;
+    margin-top: 5rem;
+    width: 90%;
+}
+
+.section-2 h1 {
+    margin-block: 2rem;
+}
+.section-2 .buttons-review {
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+}
+
+.section-2 .buttons-review  div {
+    font-size: 1.2rem;
+    /* font-weight: bold; */
+    border: 2px solid #13d5b5;
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    color: #13d5b5;
+    word-spacing: 0.5rem;
+}
+
+.section-2 .first-div p  {
+    margin-block: 2rem;
+}
+.section-2-links {
+    margin-block: 2rem;
+    font-size: 1.3rem;
+    flex-direction: column;
+    text-decoration: underline;
+}
+.section-2-links:hover{
+      text-decoration: none;
+      cursor: pointer;
+}
+.section-2-links:hover  .pointer-1{
+    opacity: 0;
+}
+.section-2-links a {
+    color: rgb(246, 246, 187);
+    text-decoration: none;
+}
+.section-2-links .pointer-1  {
+    mask-image:  url("./Design and Development agency building web and mobile products - thoughtbot/download (6).svg");
+    mask-size: 100% 100%;
+    background-color: rgb(246, 246, 187);
+    mask-position: center;
+    mask-repeat: no-repeat;
+    margin-top: 0.5rem;
+    display: block;
+    width: 60px;
+    height: 10px;
+    object-fit: cover;
+}
+.director-ux {
+    margin: auto;
+    width: 80%;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+    position: relative;
+    /* border: 1px solid grey; */
+}
+.director-ux p {
+    line-height: 1.5rem;
+    /* position: relative; */
+}
+
+.coma {
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-family:  serif;
+}
+
+.profile-img-1 {
+    margin-top: 2rem;
+    display: flex;
+    width: 80%;
+    gap: 1rem
+}
+
+.profile-pic img{
+    width: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.director-ux::before{
+    position: absolute;
+    background-color: #382121;
+    content: '';
+    left: -3rem;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    z-index: -1000;
+}
+
+.outside-box {
+    position: relative;
+    top: 4rem;
+    margin-top: 4rem;
+    width: 90%;
+    margin: auto;
+}
+.section-3 {
+    margin: auto;
+    margin-block: 1rem;
+    width: 100%;
+}
+.outside-box > p {
+    margin-top: 5rem;
+    text-transform: uppercase;
+}
+.outside-box h1 {
+    width: 80%;
+    font-size: 2.4rem;
+    margin-block: 1rem 2rem;
+}
+.section-3-links {
+    margin-block: 2rem;
+    font-size: 1.3rem;
+    flex-direction: column;
+    text-decoration: underline;
+}
+.section-3-links:hover{
+      text-decoration: none;
+      cursor: pointer;
+}
+.section-3-links:hover  .pointer-2{
+    opacity: 0;
+}
+.section-3-links a {
+    color: rgb(246, 246, 187);
+    text-decoration: none;
+}
+.section-3-links .pointer-2  {
+    mask-image:  url("./Design and Development agency building web and mobile products - thoughtbot/download (6).svg");
+    mask-size: 100% 100%;
+    background-color: rgb(246, 246, 187);
+    mask-position: center;
+    mask-repeat: no-repeat;
+    margin-top: 0.5rem;
+    display: block;
+    border: 1px solid blue;
+    width: 60px;
+    height: 10px;
+    object-fit: cover;
+}
+
+.multi-links p {
+    font-size: 1.3rem;
+}
+.multi-links a {
+    font-size: 1.3rem;
+    line-height: 2.5rem;
+    color: white;
+}
+.multi-links a:hover {
+    text-decoration: none;
+    color: rgb(244, 200, 117);
+}
+
+
+
+
+
+@media screen and (min-width: 1200px) {
+    nav .nav-mobile{
+        display: none;
+    }
+    nav .nav-desktop {
+        display: flex;
+      background: #201313;
+    /* background-color: red; */
+    width: 100%;
+    top: 0;
+    padding-block: 1rem;
+    z-index: 1000;
+    position: fixed;
+    justify-content: space-between;
+    }
+    .nav-desktop .logo {
+        display: flex;
+        gap: 1rem;
+        margin-inline: 2rem;
+        align-items: center;
+    }
+    .nav-desktop .logo .logo-1-h1 {
+        align-content: start;
+    }
+      .nav-desktop .nav-links {
+        align-content: center;
+      }
+    .nav-desktop .nav-links ul  {
+        list-style: none;
+        display: flex;
+        gap: 2rem;
+    }
+    .nav-desktop .nav-links ul  li a{
+        text-decoration: none;
+        color: white;
+        font-size: 1.5rem;
+    }
+     .nav-desktop .nav-links ul  li a:hover{
+        color: rgb(244, 200, 117);
+        text-decoration: underline;
+     }
+     .nav-links ul .services::after{
+        content: 'meu';
+        mask-image: url('./Design and Development agency building web and mobile products - thoughtbot/download (8).svg');
+          background-color: white;
+          mask-size: 50% 80%;
+          mask-position: center;
+          mask-repeat: no-repeat;
+     }
+     .nav-links ul .resources::after{
+        content: 'meu';
+        mask-image: url('./Design and Development agency building web and mobile products - thoughtbot/download (8).svg');
+          background-color: white;
+          mask-size: 50% 80%;
+          mask-position: center;
+          mask-repeat: no-repeat;
+     }
+
+    .nav-desktop .nav-button button {
+    margin-inline: 2rem;
+    font-size: 1.3rem;
+    color: white;
+    font-weight: bold;
+    padding: 1rem 3rem;
+    background: rgb(235, 67, 67);
+    border-radius: 40px;
+    cursor: pointer;
+    border: 3px solid   #201313;
+    }
+    .nav-desktop .nav-button button:hover {
+    outline: rgb(235, 67, 67) solid 4px;
+    /* border: 2px solid   #201313; */
+}
+.section-1 {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.section-1 .img-1 img {
+    width: 150%;
+    display: block;
+}
+.section-1-text {
+    align-content: center;
+}
+.section-1 .img-2 img {
+    width: 100%;
+}
+.section-2 {
+    display: flex;
+    gap: 10rem;
+}
+.section-2 .first-div .buttons-review {
+    display: flex;
+    flex-direction: column;
+}
+.section-2 .first-div .buttons-review .one {
+    width:15rem;
+    flex-shrink: 0;
+}
+.section-2 .first-div .buttons-review .two {
+    width: 18rem;
+}
+.section-2 .first-div .buttons-review .three {
+    width: 10rem;
+}
+.outside-box {
+    position: relative;
+    top: 10rem;
+}
+.section-3 {
+    display: flex;
+    gap: 5rem;
+}
+.section-3 .section-3-1 {
+    width: 50%;
+}
+.section-4 {
+    position: relative;
+    top: 5rem;
+    display: flex;
+    gap: 5rem;
+}
+.section-4 .patner-logos img {
+    width: 50px;
+}
+.section-4 .patner-logos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+}
+.section-5 {
+    position: relative;
+    top: 10rem;
+    display: flex;
+    gap: 8rem;
+}
+.order-1{
+    order: 2;
+}
+.section-6 {
+    position: relative;
+    top: 10rem;
+}
+ .section-6 .multiple-img {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+}
+.article {
+    position: relative;
+    top: 15rem;
+}
+
+.section-8{
+    position: relative;
+    top: 18rem;
+    display: flex;
+    gap: 10rem;
+}
+.section-8 .order-2 img {
+    width: 500px;
+    margin-block: 0rem;
+}
+.section-9 {
+    position: relative;
+    top: 20rem;
+}
+.section-9 .container-links {
+    margin-bottom: 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+}
+.section-9 h1 {
+    margin-block: 1rem 0;
+}
+.section-10 {
+    position: relative;
+    top: 15rem;
+}
+.section-10 {
+    padding-block: 10rem;
+    display: flex;
+    justify-content: space-between;
+}
+.section-11 {
+    position: relative;
+    top: 5rem;
+    margin-block: 15rem;
+    display: flex;
+    justify-content: space-between;
+}
+.section-11 .logo {
+    align-content: start;
+}
+
+
+
+} 
+
+
+
+
+
+
+@media screen and (min-width: 700px) {
+     .section-6 .multiple-img {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+}
+
+.section-11 .all-links  {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 3rem;
+}
+}
+
+
+
+
+
+.section-4 {
+    margin: auto;
+    width: 90%;
+    margin-top: 9rem;
+    margin-bottom: 4rem;
+}
+.section-4 p:nth-child(1) {
+    text-transform: uppercase;
+    font-size: 1.1rem;
+}
+.section-4 h1 {
+    margin-block: 1rem 3rem;
+}
+
+.section-4 p:nth-last-child(3){
+    margin-bottom: 2rem;
+}
+
+#section-4-link {
+    margin-bottom: 2rem;
+}
+
+.patner-logos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    /* border: 1px solid red; */
+}
+.patner-logos div {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding-inline: 1rem;
+    padding-block: 1rem;
+}
+.patner-logos img {
+    width: 50%;
+    /* width: 100px; */
+}
+
+.section-5{
+    margin: auto;
+    width: 90%;
+    margin-block: 5rem;
+
+}
+.section-5 p:nth-child(1) {
+    text-transform: uppercase;
+}
+.section-5 h1 {
+    margin-block: 1rem 2rem;
+
+}
+.section-5 img {
+    width: 100%;
+}
+
+.section-6 {
+    margin: auto;
+    width: 90%;
+}
+.section-6 p:nth-child(1) {
+    text-transform: uppercase;
+}
+.section-6 h1 {
+    margin-block: 2rem;
+}
+
+.multiple-img {
+    display: grid;
+    gap: 4rem;
+}
+.multiple-img div img {
+    width: 100%;
+    border-radius: 10px;
+}
+.multiple-img div p {
+    margin-top: 0.5rem;
+}
+.article {
+    padding-block: 3rem;
+    margin-block: 2rem;
+    background-color: #382121;
+}
+ .article .section-7 {
+    margin: auto;
+    width: 90%;
+}
+.section-7 .comment {
+    line-height: 2rem;
+    color: white;
+}
+
+.profile-img-2 {
+    margin-block: 2rem 3rem;
+    display: flex;
+    width: 80%;
+    gap: 1rem
+}
+
+.profile-img-2 img{
+    width: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.section-8 {
+    margin: auto;
+    width: 90%;
+}
+
+.section-8 p:nth-child(1) {
+    margin-block: 1rem;
+    text-transform: uppercase;
+}
+
+.section-8 h1 {
+    margin-block: 1rem 2rem;
+}
+
+.section-8 div img {
+    margin-block: 1rem;
+    width: 100%;
+}
+.section-9 {
+    margin: auto;
+    width: 90%;
+}
+.section-9 p:nth-child(1) {
+    text-transform: uppercase;
+    font-size: 1rem;
+    word-spacing: 0.2rem;
+}
+.section-9 h1:nth-child(2) {
+    margin-block: 1rem 2rem;
+}
+
+.section-9 h2{ 
+    margin-block: 1rem;
+}
+.container-links{
+    display: flex;
+    flex-direction: column;
+}
+.container-links  div{
+    margin-block: 1rem;
+}
+
+.section-10 {
+    background-color: rgb(59, 12, 59);
+    padding-block: 4rem;
+}
+.section-10 div {
+    margin: auto;
+    margin-inline: 2rem;
+}
+.section-10 div h1 {
+    margin-bottom: 2rem;
+}
+.section-10 button {
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: 40px;
+    font-weight: bold;
+     font-size: 1.3rem;
+    color:  rgb(59, 12, 59);
+    cursor: pointer;
+    border: 3px solid   rgb(59, 12, 59);
+}
+.section-10 div button:hover {
+    outline: white solid 4px;
+}
+.section-11 {
+    margin: auto;
+    width: 90%;
+    margin-block: 12rem 5rem;
+}
+.section-11 .logo {
+    margin-block: 2rem 5rem;
+    display: flex;
+    gap: 2rem;
+}
+.section-11 .logo .logo-1-h1 {
+    display: block;
+}
+.all-links{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.all-links a {
+    font-size: 1.3rem;
+    line-height: 2rem;
+    color: white;
+    display: block;
+    text-transform: capitalize;
+}
+.all-links a:hover {
+    text-decoration: none;
+    color: rgb(244, 200, 117);
+}
+.all-links #lets-talk {
+    color:rgb(246, 246, 187);
+}
+.all-links #lets-talk:hover {
+    color: rgb(244, 200, 117);
+}
+
+.footer {
+    margin: auto;
+    width: 90%;
+    margin-block: 3rem;
+}
+.footer div p {
+    margin-block: 0.3rem;
+}
+.num-link {
+    display: flex;
+    flex-direction: column;
+}
+.footer .num-link span a {
+    color: white;
+}
+.footer .num-link span a:hover {
+    text-decoration: none;
+}
+.num-link p a {
+    color: white;
+}
+.num-link p a:hover {
+    text-decoration: none;
+}
+.num-link span {
+    font-size: 1.1rem;
+}
+.num-link .link-1 {
+    display: flex;
+    gap: 1rem;
+}
+.num-link .link-2 {
+    display: flex;
+    gap: 1rem;
+}
